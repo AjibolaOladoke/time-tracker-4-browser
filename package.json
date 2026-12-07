@@ -54,7 +54,7 @@
         "postcss": "^8.5.29",
         "postcss-loader": "^8.2.1",
         "postcss-rtlcss": "^6.0.0",
-        "puppeteer": "^25.13.0",
+        "puppeteer": "^26.0.0",
         "ts-checker-rspack-plugin": "^1.6.2",
         "tsx": "^4.23.15",
         "typescript": "7.0.2",
